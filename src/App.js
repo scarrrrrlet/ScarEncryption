@@ -188,7 +188,6 @@ export default function App() {
               </div>
               <output
                 htmlFor="input key"
-                role="status"
                 aria-live="polite"
                 className={`block flex-1 min-h-[10rem] px-4 pb-4 pt-1 leading-relaxed ${
                   mode === 'encrypt' ? 'font-mono text-sm break-all select-all' : 'text-[15px] whitespace-pre-wrap break-words'
