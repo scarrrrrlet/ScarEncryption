@@ -1,3 +1,44 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+:root {
+  --bg: 243 241 236;
+  --surface: 251 250 247;
+  --sunken: 239 236 230;
+  --ink: 28 27 25;
+  --muted: 109 106 99;
+  --line: 216 212 202;
+  --accent: 168 36 28;
+  --accent-hover: 142 29 22;
+  --on-accent: 255 255 255;
+  --ok: 45 106 58;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: 19 19 18;
+    --surface: 26 26 24;
+    --sunken: 22 22 20;
+    --ink: 231 228 221;
+    --muted: 155 151 141;
+    --line: 47 46 42;
+    --accent: 224 87 77;
+    --accent-hover: 234 108 98;
+    --on-accent: 26 12 10;
+    --ok: 124 196 138;
+    color-scheme: dark;
+  }
+}
+
+body {
+  background: rgb(var(--bg));
+  color: rgb(var(--ink));
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgb(var(--accent));
+  color: rgb(var(--on-accent));
+}

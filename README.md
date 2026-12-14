@@ -18,15 +18,12 @@ This project was redesigned with a modern tech stack to offer a fast, reliable, 
 
 - **AES-256 Encryption:** Utilizes the industry-standard **Advanced Encryption Standard (AES)** via CryptoJS for robust security.
 - **Client-Side Operations:** All encryption and decryption processes happen locally in your browser. Your data and keys are never stored or transmitted.
-- **Modern UI/UX:** 
-  - Glassmorphism design with gradient accents
-  - Smooth animations and transitions
-  - Animated background effects
-  - Responsive design that works beautifully on all devices
-- **Interactive Feedback:** 
-  - Real-time error validation
-  - One-click copy to clipboard
-  - Visual feedback on all actions
+- **Built for the job:**
+  - Explicit Encrypt / Decrypt modes with side-by-side input and output
+  - Monospace ciphertext, one-click copy, and "use as input" to check a round trip
+  - Detects pasted ciphertext and offers to switch to Decrypt
+  - Clear errors for a wrong passphrase or malformed ciphertext
+  - Light and dark themes that follow your system setting
 - **Easy to Use:** A straightforward interface—just type your text, enter a key, and click to encrypt or decrypt.
 - **Zero Server Dependency:** Runs entirely in your browser with no backend required.
 
@@ -44,7 +41,7 @@ Check out the live version of the tool hosted on GitHub Pages:
 
 This project is built with modern web technologies:
 
-- **React 18:** For building the interactive user interface
+- **React 19:** For building the interactive user interface
 - **Tailwind CSS:** For modern, utility-first styling
 - **Lucide React:** For beautiful, consistent icons
 - **CryptoJS:** A powerful library for handling the AES encryption and decryption logic
